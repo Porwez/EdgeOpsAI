@@ -1,4 +1,3 @@
-@"
 __pycache__/
 *.py[cod]
 .venv/
@@ -7,4 +6,3 @@ venv/
 .streamlit/secrets.toml
 .pytest_cache/
 .ipynb_checkpoints/
-"@ | Set-Content .gitignore
