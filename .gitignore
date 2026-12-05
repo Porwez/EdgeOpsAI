@@ -6,3 +6,18 @@ venv/
 .streamlit/secrets.toml
 .pytest_cache/
 .ipynb_checkpoints/
+# Live monitoring database
+data/live/*.db
+data/live/*.db-shm
+data/live/*.db-wal
+
+# Kafka and local embedding cache
+data/onnx_cache/
+# Generated vector database
+data/vector_store/
+
+# Local editor settings
+.vscode/
+
+# Maintenance manuals (provide locally)
+data/knowledge_base/*.pdf

@@ -8,7 +8,7 @@ ENV PYTHONUNBUFFERED=1
 
 COPY requirements.txt .
 
-RUN pip install --no-cache-dir --retries 5 --timeout 120 -r requirements.txt
+RUN pip install --no-cache-dir --retries 15 --timeout 600 -r requirements.txt
 
 COPY . .
 

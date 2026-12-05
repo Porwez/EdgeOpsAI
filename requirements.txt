@@ -1,5 +1,4 @@
 
-
 pandas
 numpy
 scikit-learn
@@ -9,3 +8,20 @@ seaborn
 joblib
 streamlit
 plotly
+shap==0.54.1
+
+# Gemini and Agentic AI
+langchain
+langchain-core
+langchain-google-genai
+langgraph
+python-dotenv
+
+# Testing
+pytest
+kafka-python
+
+# FastAPI Backend
+fastapi
+uvicorn[standard]
+pydantic
