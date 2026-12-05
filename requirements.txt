@@ -16,6 +16,7 @@ langchain-core
 langchain-google-genai
 langgraph
 python-dotenv
+langchain-chroma
 
 # Testing
 pytest
