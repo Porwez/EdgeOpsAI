@@ -12,4 +12,4 @@ RUN pip install --no-cache-dir --retries 15 --timeout 600 -r requirements.txt
 
 COPY . .
 
-CMD ["python", "--version"]
+CMD ["sh", "-c", "streamlit run src/dashboard.py --server.address=0.0.0.0 --server.port=${PORT:-8501}"]
